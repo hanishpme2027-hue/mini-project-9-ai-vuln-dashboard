@@ -1,0 +1,88 @@
+{
+  "_instructions": "Fill in your actual Mini Project 8 (Windows/Linux Security Assessment) findings below, then import this file from the dashboard's 'Project 8 Checklist' tab. Allowed status values: 'Pass', 'Warn', 'Fail', 'Partial (MP7)', 'Not Assessed'. Allowed severity values: 'Critical', 'High', 'Medium', 'Low', 'Informational', 'Pending'.",
+  "project": "MP8",
+  "preparedBy": "Hanish P.",
+  "assessmentDate": "YYYY-MM-DD",
+  "controls": [
+    {
+      "id": "P8-01",
+      "domain": "User account security",
+      "status": "Not Assessed",
+      "severity": "Pending",
+      "osScope": "Windows & Linux",
+      "evidenceNotes": "",
+      "findingTitle": "",
+      "cvssScore": 0
+    },
+    {
+      "id": "P8-02",
+      "domain": "Password policies",
+      "status": "Not Assessed",
+      "severity": "Pending",
+      "osScope": "Windows & Linux",
+      "evidenceNotes": "",
+      "findingTitle": "",
+      "cvssScore": 0
+    },
+    {
+      "id": "P8-03",
+      "domain": "Firewall configurations",
+      "status": "Not Assessed",
+      "severity": "Pending",
+      "osScope": "Windows & Linux",
+      "evidenceNotes": "",
+      "findingTitle": "",
+      "cvssScore": 0
+    },
+    {
+      "id": "P8-04",
+      "domain": "Running services",
+      "status": "Not Assessed",
+      "severity": "Pending",
+      "osScope": "Windows & Linux",
+      "evidenceNotes": "",
+      "findingTitle": "",
+      "cvssScore": 0
+    },
+    {
+      "id": "P8-05",
+      "domain": "File permissions",
+      "status": "Not Assessed",
+      "severity": "Pending",
+      "osScope": "Windows & Linux",
+      "evidenceNotes": "",
+      "findingTitle": "",
+      "cvssScore": 0
+    },
+    {
+      "id": "P8-06",
+      "domain": "Security updates",
+      "status": "Not Assessed",
+      "severity": "Pending",
+      "osScope": "Windows & Linux",
+      "evidenceNotes": "",
+      "findingTitle": "",
+      "cvssScore": 0
+    },
+    {
+      "id": "P8-07",
+      "domain": "Audit logs",
+      "status": "Not Assessed",
+      "severity": "Pending",
+      "osScope": "Windows & Linux",
+      "evidenceNotes": "",
+      "findingTitle": "",
+      "cvssScore": 0
+    },
+    {
+      "id": "P8-08",
+      "domain": "Antivirus and endpoint protection",
+      "status": "Not Assessed",
+      "severity": "Pending",
+      "osScope": "Windows & Linux",
+      "evidenceNotes": "",
+      "findingTitle": "",
+      "cvssScore": 0
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0",
+  "dashboardTitle": "Mini Project 9 — AI-Assisted Vulnerability Prioritisation Dashboard",
+  "preparedBy": "Hanish P.",
+  "generatedDate": "2026-12-23",
+  "project8ReportAttached": false,
+  "defaultWeights": {
+    "cvss": 30,
+    "exploit": 25,
+    "exposure": 15,
+    "eol": 15,
+    "confidence": 10,
+    "quickWin": 5
+  },
+  "findings": [
+    {
+      "id": "F-01",
+      "project": "MP7",
+      "category": "Security Updates / Network Vulnerability",
+      "p8DomainId": "P8-06",
+      "title": "SMBv1 MS17-010 Remote Code Execution Vulnerability",
+      "asset": "10.10.10.20 (windows7)",
+      "osScope": "Windows",
+      "reportSeverity": "High",
+      "cve": "CVE-2017-0143",
+      "cvssScore": 8.8,
+      "status": "Open",
+      "evidenceBasis": "Verified — MP7 PDF (p. 2, 4, 5)",
+      "factors": {
+        "cvss": 88,
+        "exploit": 98,
+        "exposure": 92,
+        "eol": 90,
+        "confidence": 95,
+        "quickWin": 88
+      },
+      "slaTarget": "Immediate (0–24 hours)"
+    },
+    {
+      "id": "F-02",
+      "project": "MP7",
+      "category": "Operating System Lifecycle / Security Updates",
+      "p8DomainId": "P8-06",
+      "title": "Legacy End-of-Life Operating System (Windows 7 SP1)",
+      "asset": "10.10.10.20 (windows7)",
+      "osScope": "Windows",
+      "reportSeverity": "High",
+      "cve": "N/A (Platform EOL)",
+      "cvssScore": 7.5,
+      "status": "Open",
+      "evidenceBasis": "Verified — MP7 PDF (p. 2, 4, 5)",
+      "factors": {
+        "cvss": 75,
+        "exploit": 72,
+        "exposure": 76,
+        "eol": 100,
+        "confidence": 95,
+        "quickWin": 38
+      },
+      "slaTarget": "High (7–30 days / isolate now)"
+    },
+    {
+      "id": "F-03",
+      "project": "MP7",
+      "category": "Running Services / Network Attack Surface",
+      "p8DomainId": "P8-04",
+      "title": "Exposed Legacy Windows Network Services (RPC, NetBIOS, SMB)",
+      "asset": "10.10.10.20 (windows7)",
+      "osScope": "Windows",
+      "reportSeverity": "Medium",
+      "cve": "N/A (Exposure)",
+      "cvssScore": 5.8,
+      "status": "Open",
+      "evidenceBasis": "Verified — MP7 PDF (p. 2, 4, 5)",
+      "factors": {
+        "cvss": 58,
+        "exploit": 55,
+        "exposure": 85,
+        "eol": 75,
+        "confidence": 95,
+        "quickWin": 76
+      },
+      "slaTarget": "Within 1 week"
+    },
+    {
+      "id": "F-04",
+      "project": "MP7",
+      "category": "Running Services / Baseline Posture",
+      "p8DomainId": "P8-04",
+      "title": "Remote Desktop Port Closed (TCP 3389)",
+      "asset": "10.10.10.20 (windows7)",
+      "osScope": "Windows",
+      "reportSeverity": "Informational",
+      "cve": "N/A (Informational)",
+      "cvssScore": 0.0,
+      "status": "Accepted",
+      "evidenceBasis": "Verified — MP7 PDF (p. 2, 4, 5)",
+      "factors": {
+        "cvss": 0,
+        "exploit": 5,
+        "exposure": 8,
+        "eol": 20,
+        "confidence": 90,
+        "quickWin": 10
+      },
+      "slaTarget": "Ongoing monitoring"
+    }
+  ],
+  "historicalExcluded": {
+    "asset": "Metasploitable 2 (Mini Projects 5 & 6)",
+    "totalCarriedOver": 5,
+    "critical": 1,
+    "high": 4,
+    "includedInActiveTotals": false
+  }
+}

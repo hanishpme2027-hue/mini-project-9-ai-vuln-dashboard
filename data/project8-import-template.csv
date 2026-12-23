@@ -1,0 +1,9 @@
+id,domain,status,severity,osScope,findingTitle,cvssScore,evidenceNotes
+P8-01,User account security,Not Assessed,Pending,Windows & Linux,,0,
+P8-02,Password policies,Not Assessed,Pending,Windows & Linux,,0,
+P8-03,Firewall configurations,Not Assessed,Pending,Windows & Linux,,0,
+P8-04,Running services,Not Assessed,Pending,Windows & Linux,,0,
+P8-05,File permissions,Not Assessed,Pending,Windows & Linux,,0,
+P8-06,Security updates,Not Assessed,Pending,Windows & Linux,,0,
+P8-07,Audit logs,Not Assessed,Pending,Windows & Linux,,0,
+P8-08,Antivirus and endpoint protection,Not Assessed,Pending,Windows & Linux,,0,
